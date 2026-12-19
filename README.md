@@ -3,7 +3,7 @@
 Каналы YouTube, просмотр, скачивание и монтаж 9:16 с анимированным шариком — всё в одном окне,
 полностью локально на компьютере (Windows).
 
-**Версия:** 1.2.0
+**Версия:** 1.2.3
 
 ## Скачать
 
@@ -60,7 +60,7 @@ py -m venv .venv
 
 ```powershell
 .\.venv\Scripts\pip install pyinstaller
-.\.venv\Scripts\flet pack src\main.py --name "Clip Studio" --icon src\assets\icon.ico --product-version "1.2.0" --add-data "src\assets;assets"
+.\.venv\Scripts\flet pack src\main.py --name "Clip Studio" --icon src\assets\icon.ico --product-version "1.2.3" --add-data "src\assets;assets"
 ```
 
 Готовый файл — `dist\Clip Studio.exe`.
