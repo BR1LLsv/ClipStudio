@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Clip Studio</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="icon.png" alt="Clip Studio icon">
+    <a class="name" href="./">Clip Studio</a>
+    <nav>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="#ru">Русская версия</a>
+    </nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective date: December 21, 2026</p>
+
+  <p>This Privacy Policy explains what information Clip Studio (“the app”, “we”) handles, where it is stored and
+     who it is shared with. Clip Studio is a desktop application for Windows. <b>We do not operate any servers
+     and we do not collect your personal data.</b> Almost everything the app uses stays on your own computer.</p>
+
+  <h2>1. Information stored on your computer</h2>
+  <p>The app keeps its data in the folder <code>%USERPROFILE%\.clip_studio</code> and your videos in the folder you
+     choose (by default <code>%USERPROFILE%\Videos\ClipStudio</code>). This includes:</p>
+  <ul>
+    <li>app settings, your projects and drafts;</li>
+    <li>keys and tokens you enter yourself (for example a Groq API key or a Telegram bot token);</li>
+    <li>for each TikTok account you connect: the TikTok Client Key and Client Secret you entered, the access token
+        and refresh token issued by TikTok, the account’s open_id, username and display name;</li>
+    <li>your TikTok publishing queue: which project, account, date/time, caption and post settings you chose.</li>
+  </ul>
+  <p>This data is never sent to us. It is used only by the app on your computer.</p>
+
+  <h2>2. TikTok data</h2>
+  <p>When you connect a TikTok account, you sign in on TikTok’s own page and TikTok asks you to grant access.
+     The app requests only these permissions (scopes):</p>
+  <table>
+    <tr><th>Scope</th><th>What it is used for</th></tr>
+    <tr><td><code>user.info.basic</code></td><td>Showing which account is connected (username / display name).</td></tr>
+    <tr><td><code>video.publish</code></td><td>Uploading and publishing the videos you schedule, to your own account.</td></tr>
+  </table>
+  <p>Before each post the app also requests the account’s creator information from TikTok (nickname, available
+     privacy options, whether comments/Duet/Stitch are allowed, maximum video length) to show the correct options.</p>
+  <p>The app sends to TikTok only what you chose for a post: the video file, the caption, the visibility level,
+     the interaction settings and the commercial content disclosure. Videos are published only after you have
+     scheduled them yourself. We do not read your TikTok messages, followers, other videos or analytics, and we
+     do not share TikTok data with anyone.</p>
+  <p><b>Retention and deletion.</b> TikTok tokens stay on your computer until you disconnect the account in
+     <i>Settings → TikTok</i>, remove the app with <i>Settings → Delete completely from PC</i>, or delete the folder
+     above. You can also revoke Clip Studio’s access at any time in the TikTok app, in the section of the settings
+     that manages apps connected to your account.</p>
+
+  <h2>3. Other services the app connects to</h2>
+  <p>The app talks directly to the following services only when you use the related feature. Each of them has its
+     own privacy policy.</p>
+  <table>
+    <tr><th>Service</th><th>When</th><th>What is sent</th></tr>
+    <tr><td>TikTok</td><td>Connecting an account, publishing</td><td>See section 2.</td></tr>
+    <tr><td>YouTube</td><td>Browsing channels, downloading a video</td><td>Requests for the channel/video pages and files you open.</td></tr>
+    <tr><td>Groq</td><td>Automatic subtitles, only if you entered your own Groq key</td><td>The audio of the clip, to get a transcript.</td></tr>
+    <tr><td>Telegram</td><td>Only if you set up your own Telegram bot</td><td>Exported videos and short messages, to your own bot and chat.</td></tr>
+    <tr><td>GitHub</td><td>On app start</td><td>Checking for a new app version and reading the public Premium list (no personal data is sent).</td></tr>
+  </table>
+
+  <h2>4. Anonymous install ID</h2>
+  <p>On first launch the app creates a random anonymous ID (for example <code>a6db12171900</code>). It is not
+     derived from your name, e-mail, device or IP address. The app sends it once as a short public note
+     (a GitHub issue in the <a href="https://github.com/BR1LLsv/ClipStudio">ClipStudio repository</a>) together
+     with the app version and the time, so that the author can see that a new copy was installed and can grant
+     Premium. The same ID is shown to you in <i>Settings → Premium</i>. No other information is attached to it.</p>
+
+  <h2>5. Children</h2>
+  <p>The app is not directed to children. To connect a TikTok account you must meet TikTok’s own minimum age
+     requirements.</p>
+
+  <h2>6. Security</h2>
+  <p>Connections to TikTok and the other services use HTTPS. Your tokens and keys are stored in a local file on
+     your computer; keep your Windows account protected and do not share that folder.</p>
+
+  <h2>7. Changes</h2>
+  <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+  <h2>8. Contact</h2>
+  <p>For questions or data requests, open an issue at
+     <a href="https://github.com/BR1LLsv/ClipStudio/issues">github.com/BR1LLsv/ClipStudio/issues</a>.</p>
+
+  <div class="lang" id="ru" lang="ru">
+    <h1>Политика конфиденциальности</h1>
+    <p class="muted">Действует с 21 декабря 2026 г.</p>
+    <p>Clip Studio — программа для Windows. <b>У нас нет серверов, и мы не собираем ваши персональные данные.</b>
+       Почти всё, с чем работает программа, остаётся на вашем компьютере.</p>
+
+    <h2>1. Что хранится на компьютере</h2>
+    <p>Данные программы лежат в папке <code>%USERPROFILE%\.clip_studio</code>, видео — в выбранной вами папке
+       (по умолчанию <code>%USERPROFILE%\Videos\ClipStudio</code>): настройки, проекты и черновики; ключи и токены,
+       которые вы вводите сами (Groq, Telegram); для каждого подключённого аккаунта TikTok — введённые Client Key и
+       Client Secret, токены доступа от TikTok, open_id, имя пользователя и ник; очередь публикаций. Нам эти данные
+       не передаются.</p>
+
+    <h2>2. Данные TikTok</h2>
+    <p>Аккаунт подключается через официальную страницу входа TikTok. Программа запрашивает только права
+       <code>user.info.basic</code> (показать, какой аккаунт подключён) и <code>video.publish</code> (выложить
+       запланированные вами видео в ваш аккаунт). Перед публикацией программа получает у TikTok сведения об
+       аккаунте (ник, доступные варианты видимости, разрешены ли комментарии, дуэты и склейки, максимальная
+       длина видео). В TikTok отправляется только то, что вы выбрали для поста: файл, подпись, видимость,
+       настройки взаимодействия и пометка о рекламе. Мы не читаем ваши сообщения, подписчиков, другие видео и
+       статистику и никому не передаём данные TikTok.</p>
+    <p>Токены хранятся на компьютере, пока вы не отключите аккаунт в «Настройки → TikTok», не удалите программу
+       кнопкой «Удалить полностью с ПК» или не удалите папку вручную. Доступ программы можно в любой момент
+       отозвать в приложении TikTok, в разделе настроек, где управляются подключённые приложения.</p>
+
+    <h2>3. Другие сервисы</h2>
+    <p>Программа обращается к ним напрямую и только при использовании соответствующей функции: TikTok
+       (подключение и публикация), YouTube (просмотр каналов и скачивание), Groq (автосубтитры — отправляется
+       звук ролика, только если вы указали свой ключ), Telegram (готовые видео в ваш собственный бот, только если
+       вы его настроили), GitHub (проверка новой версии и чтение публичного списка Премиум — без личных данных).</p>
+
+    <h2>4. Анонимный ID установки</h2>
+    <p>При первом запуске программа создаёт случайный анонимный ID — он не связан с вашим именем, почтой,
+       устройством или IP. Один раз он отправляется публичной заметкой (GitHub issue в
+       <a href="https://github.com/BR1LLsv/ClipStudio">репозитории ClipStudio</a>) вместе с версией программы и
+       временем, чтобы автор видел новые установки и мог выдать Премиум. Этот же ID показан в
+       «Настройки → Премиум».</p>
+
+    <h2>5–8. Дети, безопасность, изменения, связь</h2>
+    <p>Программа не предназначена для детей; для подключения TikTok нужно соответствовать возрастным требованиям
+       TikTok. Соединения идут по HTTPS. Новая версия политики будет опубликована на этой странице с новой датой.
+       Вопросы и запросы по данным — <a href="https://github.com/BR1LLsv/ClipStudio/issues">github.com/BR1LLsv/ClipStudio/issues</a>.</p>
+  </div>
+
+  <footer>© 2026 Clip Studio · <a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</div>
+</body>
+</html>
